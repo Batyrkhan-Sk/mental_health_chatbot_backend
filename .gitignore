@@ -1,0 +1,6 @@
+keyword_list.pkl
+linear_svm_mental_health.pkl
+tfidf_vectorizer.pkl
+venv/
+.venv/
+__pycache__/
